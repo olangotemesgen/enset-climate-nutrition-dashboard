@@ -1,0 +1,591 @@
+indicator_id,indicator,survey,year,group,category,value_pct,n_unweighted
+CN_NUTS_C_HA2,Children stunted,ET2000DHS,2000,Total,Total,57.7,9214
+CN_NUTS_C_HA2,Children stunted,ET2000DHS,2000,Residence,Urban,47.6,1490
+CN_NUTS_C_HA2,Children stunted,ET2000DHS,2000,Residence,Rural,58.9,7724
+CN_NUTS_C_HA2,Children stunted,ET2000DHS,2000,Wealth quintile,Lowest,60.6,1655
+CN_NUTS_C_HA2,Children stunted,ET2000DHS,2000,Wealth quintile,Second,59.9,1717
+CN_NUTS_C_HA2,Children stunted,ET2000DHS,2000,Wealth quintile,Middle,60.4,1987
+CN_NUTS_C_HA2,Children stunted,ET2000DHS,2000,Wealth quintile,Fourth,56.7,1844
+CN_NUTS_C_HA2,Children stunted,ET2000DHS,2000,Wealth quintile,Highest,48.5,2011
+CN_NUTS_C_HA2,Children stunted,ET2000DHS,2000,Region,Tigray,61.2,1000
+CN_NUTS_C_HA2,Children stunted,ET2000DHS,2000,Region,Afar,53.1,503
+CN_NUTS_C_HA2,Children stunted,ET2000DHS,2000,Region,Amhara,63.0,1388
+CN_NUTS_C_HA2,Children stunted,ET2000DHS,2000,Region,Oromia,53.9,1883
+CN_NUTS_C_HA2,Children stunted,ET2000DHS,2000,Region,Somali,51.8,427
+CN_NUTS_C_HA2,Children stunted,ET2000DHS,2000,Region,Benishangul-Gumuz,49.7,671
+CN_NUTS_C_HA2,Children stunted,ET2000DHS,2000,Region,SNNPR,60.8,1389
+CN_NUTS_C_HA2,Children stunted,ET2000DHS,2000,Region,Gambela,41.7,497
+CN_NUTS_C_HA2,Children stunted,ET2000DHS,2000,Region,Harari,42.1,491
+CN_NUTS_C_HA2,Children stunted,ET2000DHS,2000,Region,Addis Ababa,32.9,466
+CN_NUTS_C_HA2,Children stunted,ET2000DHS,2000,Region,Dire Dawa,34.3,499
+CN_NUTS_C_HA2,Children stunted,ET2005DHS,2005,Total,Total,50.8,4105
+CN_NUTS_C_HA2,Children stunted,ET2005DHS,2005,Residence,Urban,33.0,605
+CN_NUTS_C_HA2,Children stunted,ET2005DHS,2005,Residence,Rural,52.4,3500
+CN_NUTS_C_HA2,Children stunted,ET2005DHS,2005,Wealth quintile,Lowest,52.3,1044
+CN_NUTS_C_HA2,Children stunted,ET2005DHS,2005,Wealth quintile,Second,55.3,760
+CN_NUTS_C_HA2,Children stunted,ET2005DHS,2005,Wealth quintile,Middle,52.3,722
+CN_NUTS_C_HA2,Children stunted,ET2005DHS,2005,Wealth quintile,Fourth,51.4,723
+CN_NUTS_C_HA2,Children stunted,ET2005DHS,2005,Wealth quintile,Highest,39.6,856
+CN_NUTS_C_HA2,Children stunted,ET2005DHS,2005,Region,Tigray,46.1,440
+CN_NUTS_C_HA2,Children stunted,ET2005DHS,2005,Region,Afar,42.2,241
+CN_NUTS_C_HA2,Children stunted,ET2005DHS,2005,Region,Amhara,64.0,544
+CN_NUTS_C_HA2,Children stunted,ET2005DHS,2005,Region,Oromia,43.9,826
+CN_NUTS_C_HA2,Children stunted,ET2005DHS,2005,Region,Somali,49.4,250
+CN_NUTS_C_HA2,Children stunted,ET2005DHS,2005,Region,Benishangul-Gumuz,43.8,309
+CN_NUTS_C_HA2,Children stunted,ET2005DHS,2005,Region,SNNPR,55.1,722
+CN_NUTS_C_HA2,Children stunted,ET2005DHS,2005,Region,Gambela,38.2,190
+CN_NUTS_C_HA2,Children stunted,ET2005DHS,2005,Region,Harari,43.8,230
+CN_NUTS_C_HA2,Children stunted,ET2005DHS,2005,Region,Addis Ababa,24.3,170
+CN_NUTS_C_HA2,Children stunted,ET2005DHS,2005,Region,Dire Dawa,34.6,183
+CN_NUTS_C_HA2,Children stunted,ET2011DHS,2011,Total,Total,44.4,10282
+CN_NUTS_C_HA2,Children stunted,ET2011DHS,2011,Residence,Urban,31.5,1655
+CN_NUTS_C_HA2,Children stunted,ET2011DHS,2011,Residence,Rural,46.2,8627
+CN_NUTS_C_HA2,Children stunted,ET2011DHS,2011,Wealth quintile,Lowest,49.2,3166
+CN_NUTS_C_HA2,Children stunted,ET2011DHS,2011,Wealth quintile,Second,47.7,1878
+CN_NUTS_C_HA2,Children stunted,ET2011DHS,2011,Wealth quintile,Middle,45.6,1707
+CN_NUTS_C_HA2,Children stunted,ET2011DHS,2011,Wealth quintile,Fourth,45.0,1717
+CN_NUTS_C_HA2,Children stunted,ET2011DHS,2011,Wealth quintile,Highest,29.7,1814
+CN_NUTS_C_HA2,Children stunted,ET2011DHS,2011,Region,Tigray,51.4,1140
+CN_NUTS_C_HA2,Children stunted,ET2011DHS,2011,Region,Afar,50.2,962
+CN_NUTS_C_HA2,Children stunted,ET2011DHS,2011,Region,Amhara,52.0,1120
+CN_NUTS_C_HA2,Children stunted,ET2011DHS,2011,Region,Oromia,41.4,1619
+CN_NUTS_C_HA2,Children stunted,ET2011DHS,2011,Region,Somali,33.0,798
+CN_NUTS_C_HA2,Children stunted,ET2011DHS,2011,Region,Benishangul-Gumuz,48.6,893
+CN_NUTS_C_HA2,Children stunted,ET2011DHS,2011,Region,SNNPR,44.1,1477
+CN_NUTS_C_HA2,Children stunted,ET2011DHS,2011,Region,Gambela,27.3,735
+CN_NUTS_C_HA2,Children stunted,ET2011DHS,2011,Region,Harari,29.8,537
+CN_NUTS_C_HA2,Children stunted,ET2011DHS,2011,Region,Addis Ababa,22.0,357
+CN_NUTS_C_HA2,Children stunted,ET2011DHS,2011,Region,Dire Dawa,36.3,644
+CN_NUTS_C_HA2,Children stunted,ET2016DHS,2016,Total,Total,38.4,9471
+CN_NUTS_C_HA2,Children stunted,ET2016DHS,2016,Residence,Urban,25.4,1739
+CN_NUTS_C_HA2,Children stunted,ET2016DHS,2016,Residence,Rural,39.9,7732
+CN_NUTS_C_HA2,Children stunted,ET2016DHS,2016,Wealth quintile,Lowest,44.6,3416
+CN_NUTS_C_HA2,Children stunted,ET2016DHS,2016,Wealth quintile,Second,42.8,1638
+CN_NUTS_C_HA2,Children stunted,ET2016DHS,2016,Wealth quintile,Middle,37.9,1347
+CN_NUTS_C_HA2,Children stunted,ET2016DHS,2016,Wealth quintile,Fourth,35.4,1220
+CN_NUTS_C_HA2,Children stunted,ET2016DHS,2016,Wealth quintile,Highest,25.6,1850
+CN_NUTS_C_HA2,Children stunted,ET2016DHS,2016,Region,Tigray,39.3,980
+CN_NUTS_C_HA2,Children stunted,ET2016DHS,2016,Region,Afar,41.1,878
+CN_NUTS_C_HA2,Children stunted,ET2016DHS,2016,Region,Amhara,46.3,954
+CN_NUTS_C_HA2,Children stunted,ET2016DHS,2016,Region,Oromia,36.5,1463
+CN_NUTS_C_HA2,Children stunted,ET2016DHS,2016,Region,Somali,27.4,1247
+CN_NUTS_C_HA2,Children stunted,ET2016DHS,2016,Region,Benishangul-Gumuz,42.7,759
+CN_NUTS_C_HA2,Children stunted,ET2016DHS,2016,Region,SNNPR,38.6,1208
+CN_NUTS_C_HA2,Children stunted,ET2016DHS,2016,Region,Gambela,23.5,611
+CN_NUTS_C_HA2,Children stunted,ET2016DHS,2016,Region,Harari,32.0,484
+CN_NUTS_C_HA2,Children stunted,ET2016DHS,2016,Region,Addis Ababa,14.6,423
+CN_NUTS_C_HA2,Children stunted,ET2016DHS,2016,Region,Dire Dawa,40.2,464
+CN_NUTS_C_HA2,Children stunted,ET2019DHS,2019,Total,Total,36.8,5380
+CN_NUTS_C_HA2,Children stunted,ET2019DHS,2019,Residence,Urban,26.2,1236
+CN_NUTS_C_HA2,Children stunted,ET2019DHS,2019,Residence,Rural,40.4,4144
+CN_NUTS_C_HA2,Children stunted,ET2019DHS,2019,Wealth quintile,Lowest,43.3,1782
+CN_NUTS_C_HA2,Children stunted,ET2019DHS,2019,Wealth quintile,Second,38.6,954
+CN_NUTS_C_HA2,Children stunted,ET2019DHS,2019,Wealth quintile,Middle,42.2,775
+CN_NUTS_C_HA2,Children stunted,ET2019DHS,2019,Wealth quintile,Fourth,35.2,700
+CN_NUTS_C_HA2,Children stunted,ET2019DHS,2019,Wealth quintile,Highest,22.6,1169
+CN_NUTS_C_HA2,Children stunted,ET2019DHS,2019,Region,Tigray,48.4,450
+CN_NUTS_C_HA2,Children stunted,ET2019DHS,2019,Region,Afar,42.2,588
+CN_NUTS_C_HA2,Children stunted,ET2019DHS,2019,Region,Amhara,41.5,494
+CN_NUTS_C_HA2,Children stunted,ET2019DHS,2019,Region,Oromia,35.3,698
+CN_NUTS_C_HA2,Children stunted,ET2019DHS,2019,Region,Somali,30.6,566
+CN_NUTS_C_HA2,Children stunted,ET2019DHS,2019,Region,Benishangul-Gumuz,40.7,478
+CN_NUTS_C_HA2,Children stunted,ET2019DHS,2019,Region,SNNPR,36.4,645
+CN_NUTS_C_HA2,Children stunted,ET2019DHS,2019,Region,Gambela,17.3,412
+CN_NUTS_C_HA2,Children stunted,ET2019DHS,2019,Region,Harari,36.4,416
+CN_NUTS_C_HA2,Children stunted,ET2019DHS,2019,Region,Addis Ababa,15.0,271
+CN_NUTS_C_HA2,Children stunted,ET2019DHS,2019,Region,Dire Dawa,25.4,362
+CN_NUTS_C_HA2,Children stunted,ET2024DHS,2024,Total,Total,39.9,6333
+CN_NUTS_C_HA2,Children stunted,ET2024DHS,2024,Residence,Urban,31.0,1725
+CN_NUTS_C_HA2,Children stunted,ET2024DHS,2024,Residence,Rural,43.2,4608
+CN_NUTS_C_HA2,Children stunted,ET2024DHS,2024,Wealth quintile,Lowest,48.3,2332
+CN_NUTS_C_HA2,Children stunted,ET2024DHS,2024,Wealth quintile,Second,44.0,1178
+CN_NUTS_C_HA2,Children stunted,ET2024DHS,2024,Wealth quintile,Middle,43.6,929
+CN_NUTS_C_HA2,Children stunted,ET2024DHS,2024,Wealth quintile,Fourth,35.6,811
+CN_NUTS_C_HA2,Children stunted,ET2024DHS,2024,Wealth quintile,Highest,25.8,1083
+CN_NUTS_C_HA2,Children stunted,ET2024DHS,2024,Region,Tigray,41.6,501
+CN_NUTS_C_HA2,Children stunted,ET2024DHS,2024,Region,Afar,46.0,591
+CN_NUTS_C_HA2,Children stunted,ET2024DHS,2024,Region,Amhara,43.1,506
+CN_NUTS_C_HA2,Children stunted,ET2024DHS,2024,Region,Oromia,41.3,663
+CN_NUTS_C_HA2,Children stunted,ET2024DHS,2024,Region,Somali,34.6,723
+CN_NUTS_C_HA2,Children stunted,ET2024DHS,2024,Region,Benishangul-Gumuz,51.6,369
+CN_NUTS_C_HA2,Children stunted,ET2024DHS,2024,Region,SNNPR,38.1,1800
+CN_NUTS_C_HA2,Children stunted,ET2024DHS,2024,Region,Sidama,30.8,397
+CN_NUTS_C_HA2,Children stunted,ET2024DHS,2024,Region,Central Ethiopia,35.0,445
+CN_NUTS_C_HA2,Children stunted,ET2024DHS,2024,Region,South West Ethiopia,41.8,404
+CN_NUTS_C_HA2,Children stunted,ET2024DHS,2024,Region,South Ethiopia,41.6,554
+CN_NUTS_C_HA2,Children stunted,ET2024DHS,2024,Region,Gambela,16.5,353
+CN_NUTS_C_HA2,Children stunted,ET2024DHS,2024,Region,Harari,34.8,295
+CN_NUTS_C_HA2,Children stunted,ET2024DHS,2024,Region,Addis Ababa,14.7,252
+CN_NUTS_C_HA2,Children stunted,ET2024DHS,2024,Region,Dire Dawa,33.3,280
+CN_NUTS_C_WH2,Children wasted,ET2000DHS,2000,Total,Total,12.2,9214
+CN_NUTS_C_WH2,Children wasted,ET2000DHS,2000,Residence,Urban,7.4,1490
+CN_NUTS_C_WH2,Children wasted,ET2000DHS,2000,Residence,Rural,12.7,7724
+CN_NUTS_C_WH2,Children wasted,ET2000DHS,2000,Wealth quintile,Lowest,12.1,1655
+CN_NUTS_C_WH2,Children wasted,ET2000DHS,2000,Wealth quintile,Second,12.8,1717
+CN_NUTS_C_WH2,Children wasted,ET2000DHS,2000,Wealth quintile,Middle,13.1,1987
+CN_NUTS_C_WH2,Children wasted,ET2000DHS,2000,Wealth quintile,Fourth,13.2,1844
+CN_NUTS_C_WH2,Children wasted,ET2000DHS,2000,Wealth quintile,Highest,8.7,2011
+CN_NUTS_C_WH2,Children wasted,ET2000DHS,2000,Region,Tigray,12.7,1000
+CN_NUTS_C_WH2,Children wasted,ET2000DHS,2000,Region,Afar,16.2,503
+CN_NUTS_C_WH2,Children wasted,ET2000DHS,2000,Region,Amhara,11.7,1388
+CN_NUTS_C_WH2,Children wasted,ET2000DHS,2000,Region,Oromia,11.1,1883
+CN_NUTS_C_WH2,Children wasted,ET2000DHS,2000,Region,Somali,16.7,427
+CN_NUTS_C_WH2,Children wasted,ET2000DHS,2000,Region,Benishangul-Gumuz,14.8,671
+CN_NUTS_C_WH2,Children wasted,ET2000DHS,2000,Region,SNNPR,14.8,1389
+CN_NUTS_C_WH2,Children wasted,ET2000DHS,2000,Region,Gambela,20.7,497
+CN_NUTS_C_WH2,Children wasted,ET2000DHS,2000,Region,Harari,7.3,491
+CN_NUTS_C_WH2,Children wasted,ET2000DHS,2000,Region,Addis Ababa,5.2,466
+CN_NUTS_C_WH2,Children wasted,ET2000DHS,2000,Region,Dire Dawa,12.1,499
+CN_NUTS_C_WH2,Children wasted,ET2005DHS,2005,Total,Total,12.2,4105
+CN_NUTS_C_WH2,Children wasted,ET2005DHS,2005,Residence,Urban,8.7,605
+CN_NUTS_C_WH2,Children wasted,ET2005DHS,2005,Residence,Rural,12.5,3500
+CN_NUTS_C_WH2,Children wasted,ET2005DHS,2005,Wealth quintile,Lowest,15.4,1044
+CN_NUTS_C_WH2,Children wasted,ET2005DHS,2005,Wealth quintile,Second,15.2,760
+CN_NUTS_C_WH2,Children wasted,ET2005DHS,2005,Wealth quintile,Middle,12.0,722
+CN_NUTS_C_WH2,Children wasted,ET2005DHS,2005,Wealth quintile,Fourth,8.7,723
+CN_NUTS_C_WH2,Children wasted,ET2005DHS,2005,Wealth quintile,Highest,8.3,856
+CN_NUTS_C_WH2,Children wasted,ET2005DHS,2005,Region,Tigray,13.1,440
+CN_NUTS_C_WH2,Children wasted,ET2005DHS,2005,Region,Afar,14.0,241
+CN_NUTS_C_WH2,Children wasted,ET2005DHS,2005,Region,Amhara,17.7,544
+CN_NUTS_C_WH2,Children wasted,ET2005DHS,2005,Region,Oromia,10.3,826
+CN_NUTS_C_WH2,Children wasted,ET2005DHS,2005,Region,Somali,24.2,250
+CN_NUTS_C_WH2,Children wasted,ET2005DHS,2005,Region,Benishangul-Gumuz,19.6,309
+CN_NUTS_C_WH2,Children wasted,ET2005DHS,2005,Region,SNNPR,8.2,722
+CN_NUTS_C_WH2,Children wasted,ET2005DHS,2005,Region,Gambela,11.1,190
+CN_NUTS_C_WH2,Children wasted,ET2005DHS,2005,Region,Harari,10.9,230
+CN_NUTS_C_WH2,Children wasted,ET2005DHS,2005,Region,Addis Ababa,3.3,170
+CN_NUTS_C_WH2,Children wasted,ET2005DHS,2005,Region,Dire Dawa,16.4,183
+CN_NUTS_C_WH2,Children wasted,ET2011DHS,2011,Total,Total,9.7,10282
+CN_NUTS_C_WH2,Children wasted,ET2011DHS,2011,Residence,Urban,5.7,1655
+CN_NUTS_C_WH2,Children wasted,ET2011DHS,2011,Residence,Rural,10.2,8627
+CN_NUTS_C_WH2,Children wasted,ET2011DHS,2011,Wealth quintile,Lowest,12.1,3166
+CN_NUTS_C_WH2,Children wasted,ET2011DHS,2011,Wealth quintile,Second,12.3,1878
+CN_NUTS_C_WH2,Children wasted,ET2011DHS,2011,Wealth quintile,Middle,9.4,1707
+CN_NUTS_C_WH2,Children wasted,ET2011DHS,2011,Wealth quintile,Fourth,7.7,1717
+CN_NUTS_C_WH2,Children wasted,ET2011DHS,2011,Wealth quintile,Highest,5.1,1814
+CN_NUTS_C_WH2,Children wasted,ET2011DHS,2011,Region,Tigray,10.3,1140
+CN_NUTS_C_WH2,Children wasted,ET2011DHS,2011,Region,Afar,19.5,962
+CN_NUTS_C_WH2,Children wasted,ET2011DHS,2011,Region,Amhara,9.9,1120
+CN_NUTS_C_WH2,Children wasted,ET2011DHS,2011,Region,Oromia,9.7,1619
+CN_NUTS_C_WH2,Children wasted,ET2011DHS,2011,Region,Somali,22.2,798
+CN_NUTS_C_WH2,Children wasted,ET2011DHS,2011,Region,Benishangul-Gumuz,9.9,893
+CN_NUTS_C_WH2,Children wasted,ET2011DHS,2011,Region,SNNPR,7.6,1477
+CN_NUTS_C_WH2,Children wasted,ET2011DHS,2011,Region,Gambela,12.5,735
+CN_NUTS_C_WH2,Children wasted,ET2011DHS,2011,Region,Harari,9.1,537
+CN_NUTS_C_WH2,Children wasted,ET2011DHS,2011,Region,Addis Ababa,4.6,357
+CN_NUTS_C_WH2,Children wasted,ET2011DHS,2011,Region,Dire Dawa,12.3,644
+CN_NUTS_C_WH2,Children wasted,ET2016DHS,2016,Total,Total,9.9,9596
+CN_NUTS_C_WH2,Children wasted,ET2016DHS,2016,Residence,Urban,8.7,1738
+CN_NUTS_C_WH2,Children wasted,ET2016DHS,2016,Residence,Rural,10.1,7858
+CN_NUTS_C_WH2,Children wasted,ET2016DHS,2016,Wealth quintile,Lowest,13.7,3529
+CN_NUTS_C_WH2,Children wasted,ET2016DHS,2016,Wealth quintile,Second,9.4,1656
+CN_NUTS_C_WH2,Children wasted,ET2016DHS,2016,Wealth quintile,Middle,10.5,1351
+CN_NUTS_C_WH2,Children wasted,ET2016DHS,2016,Wealth quintile,Fourth,7.2,1212
+CN_NUTS_C_WH2,Children wasted,ET2016DHS,2016,Wealth quintile,Highest,7.3,1848
+CN_NUTS_C_WH2,Children wasted,ET2016DHS,2016,Region,Tigray,11.1,978
+CN_NUTS_C_WH2,Children wasted,ET2016DHS,2016,Region,Afar,17.7,916
+CN_NUTS_C_WH2,Children wasted,ET2016DHS,2016,Region,Amhara,9.8,950
+CN_NUTS_C_WH2,Children wasted,ET2016DHS,2016,Region,Oromia,10.6,1466
+CN_NUTS_C_WH2,Children wasted,ET2016DHS,2016,Region,Somali,22.7,1289
+CN_NUTS_C_WH2,Children wasted,ET2016DHS,2016,Region,Benishangul-Gumuz,11.5,765
+CN_NUTS_C_WH2,Children wasted,ET2016DHS,2016,Region,SNNPR,6.0,1213
+CN_NUTS_C_WH2,Children wasted,ET2016DHS,2016,Region,Gambela,14.1,637
+CN_NUTS_C_WH2,Children wasted,ET2016DHS,2016,Region,Harari,10.7,487
+CN_NUTS_C_WH2,Children wasted,ET2016DHS,2016,Region,Addis Ababa,3.5,424
+CN_NUTS_C_WH2,Children wasted,ET2016DHS,2016,Region,Dire Dawa,9.7,471
+CN_NUTS_C_WH2,Children wasted,ET2019DHS,2019,Total,Total,7.0,5556
+CN_NUTS_C_WH2,Children wasted,ET2019DHS,2019,Residence,Urban,5.4,1259
+CN_NUTS_C_WH2,Children wasted,ET2019DHS,2019,Residence,Rural,7.5,4297
+CN_NUTS_C_WH2,Children wasted,ET2019DHS,2019,Wealth quintile,Lowest,11.7,1894
+CN_NUTS_C_WH2,Children wasted,ET2019DHS,2019,Wealth quintile,Second,6.9,979
+CN_NUTS_C_WH2,Children wasted,ET2019DHS,2019,Wealth quintile,Middle,5.1,790
+CN_NUTS_C_WH2,Children wasted,ET2019DHS,2019,Wealth quintile,Fourth,6.2,709
+CN_NUTS_C_WH2,Children wasted,ET2019DHS,2019,Wealth quintile,Highest,3.9,1184
+CN_NUTS_C_WH2,Children wasted,ET2019DHS,2019,Region,Tigray,9.1,452
+CN_NUTS_C_WH2,Children wasted,ET2019DHS,2019,Region,Afar,13.5,613
+CN_NUTS_C_WH2,Children wasted,ET2019DHS,2019,Region,Amhara,7.6,500
+CN_NUTS_C_WH2,Children wasted,ET2019DHS,2019,Region,Oromia,4.3,715
+CN_NUTS_C_WH2,Children wasted,ET2019DHS,2019,Region,Somali,21.4,605
+CN_NUTS_C_WH2,Children wasted,ET2019DHS,2019,Region,Benishangul-Gumuz,6.4,490
+CN_NUTS_C_WH2,Children wasted,ET2019DHS,2019,Region,SNNPR,6.3,679
+CN_NUTS_C_WH2,Children wasted,ET2019DHS,2019,Region,Gambela,13.1,420
+CN_NUTS_C_WH2,Children wasted,ET2019DHS,2019,Region,Harari,4.1,433
+CN_NUTS_C_WH2,Children wasted,ET2019DHS,2019,Region,Addis Ababa,2.2,272
+CN_NUTS_C_WH2,Children wasted,ET2019DHS,2019,Region,Dire Dawa,5.9,377
+CN_NUTS_C_WH2,Children wasted,ET2024DHS,2024,Total,Total,4.7,6376
+CN_NUTS_C_WH2,Children wasted,ET2024DHS,2024,Residence,Urban,5.0,1722
+CN_NUTS_C_WH2,Children wasted,ET2024DHS,2024,Residence,Rural,4.6,4654
+CN_NUTS_C_WH2,Children wasted,ET2024DHS,2024,Wealth quintile,Lowest,7.7,2368
+CN_NUTS_C_WH2,Children wasted,ET2024DHS,2024,Wealth quintile,Second,4.4,1183
+CN_NUTS_C_WH2,Children wasted,ET2024DHS,2024,Wealth quintile,Middle,3.1,934
+CN_NUTS_C_WH2,Children wasted,ET2024DHS,2024,Wealth quintile,Fourth,3.1,813
+CN_NUTS_C_WH2,Children wasted,ET2024DHS,2024,Wealth quintile,Highest,4.4,1078
+CN_NUTS_C_WH2,Children wasted,ET2024DHS,2024,Region,Tigray,5.2,502
+CN_NUTS_C_WH2,Children wasted,ET2024DHS,2024,Region,Afar,10.5,605
+CN_NUTS_C_WH2,Children wasted,ET2024DHS,2024,Region,Amhara,4.5,503
+CN_NUTS_C_WH2,Children wasted,ET2024DHS,2024,Region,Oromia,3.9,666
+CN_NUTS_C_WH2,Children wasted,ET2024DHS,2024,Region,Somali,13.7,728
+CN_NUTS_C_WH2,Children wasted,ET2024DHS,2024,Region,Benishangul-Gumuz,4.2,376
+CN_NUTS_C_WH2,Children wasted,ET2024DHS,2024,Region,SNNPR,4.2,1815
+CN_NUTS_C_WH2,Children wasted,ET2024DHS,2024,Region,Sidama,4.3,400
+CN_NUTS_C_WH2,Children wasted,ET2024DHS,2024,Region,Central Ethiopia,3.3,447
+CN_NUTS_C_WH2,Children wasted,ET2024DHS,2024,Region,South West Ethiopia,3.2,407
+CN_NUTS_C_WH2,Children wasted,ET2024DHS,2024,Region,South Ethiopia,4.9,561
+CN_NUTS_C_WH2,Children wasted,ET2024DHS,2024,Region,Gambela,12.9,351
+CN_NUTS_C_WH2,Children wasted,ET2024DHS,2024,Region,Harari,2.6,298
+CN_NUTS_C_WH2,Children wasted,ET2024DHS,2024,Region,Addis Ababa,2.4,251
+CN_NUTS_C_WH2,Children wasted,ET2024DHS,2024,Region,Dire Dawa,6.8,281
+CN_NUTS_C_WA2,Children underweight,ET2000DHS,2000,Total,Total,41.2,9214
+CN_NUTS_C_WA2,Children underweight,ET2000DHS,2000,Residence,Urban,28.4,1490
+CN_NUTS_C_WA2,Children underweight,ET2000DHS,2000,Residence,Rural,42.7,7724
+CN_NUTS_C_WA2,Children underweight,ET2000DHS,2000,Wealth quintile,Lowest,44.0,1655
+CN_NUTS_C_WA2,Children underweight,ET2000DHS,2000,Wealth quintile,Second,44.6,1717
+CN_NUTS_C_WA2,Children underweight,ET2000DHS,2000,Wealth quintile,Middle,45.2,1987
+CN_NUTS_C_WA2,Children underweight,ET2000DHS,2000,Wealth quintile,Fourth,39.3,1844
+CN_NUTS_C_WA2,Children underweight,ET2000DHS,2000,Wealth quintile,Highest,30.1,2011
+CN_NUTS_C_WA2,Children underweight,ET2000DHS,2000,Region,Tigray,41.8,1000
+CN_NUTS_C_WA2,Children underweight,ET2000DHS,2000,Region,Afar,45.2,503
+CN_NUTS_C_WA2,Children underweight,ET2000DHS,2000,Region,Amhara,45.5,1388
+CN_NUTS_C_WA2,Children underweight,ET2000DHS,2000,Region,Oromia,36.9,1883
+CN_NUTS_C_WA2,Children underweight,ET2000DHS,2000,Region,Somali,40.3,427
+CN_NUTS_C_WA2,Children underweight,ET2000DHS,2000,Region,Benishangul-Gumuz,35.4,671
+CN_NUTS_C_WA2,Children underweight,ET2000DHS,2000,Region,SNNPR,47.2,1389
+CN_NUTS_C_WA2,Children underweight,ET2000DHS,2000,Region,Gambela,32.0,497
+CN_NUTS_C_WA2,Children underweight,ET2000DHS,2000,Region,Harari,22.2,491
+CN_NUTS_C_WA2,Children underweight,ET2000DHS,2000,Region,Addis Ababa,11.8,466
+CN_NUTS_C_WA2,Children underweight,ET2000DHS,2000,Region,Dire Dawa,26.1,499
+CN_NUTS_C_WA2,Children underweight,ET2005DHS,2005,Total,Total,32.9,4105
+CN_NUTS_C_WA2,Children underweight,ET2005DHS,2005,Residence,Urban,17.3,605
+CN_NUTS_C_WA2,Children underweight,ET2005DHS,2005,Residence,Rural,34.3,3500
+CN_NUTS_C_WA2,Children underweight,ET2005DHS,2005,Wealth quintile,Lowest,36.5,1044
+CN_NUTS_C_WA2,Children underweight,ET2005DHS,2005,Wealth quintile,Second,37.8,760
+CN_NUTS_C_WA2,Children underweight,ET2005DHS,2005,Wealth quintile,Middle,32.8,722
+CN_NUTS_C_WA2,Children underweight,ET2005DHS,2005,Wealth quintile,Fourth,29.8,723
+CN_NUTS_C_WA2,Children underweight,ET2005DHS,2005,Wealth quintile,Highest,25.2,856
+CN_NUTS_C_WA2,Children underweight,ET2005DHS,2005,Region,Tigray,35.1,440
+CN_NUTS_C_WA2,Children underweight,ET2005DHS,2005,Region,Afar,30.9,241
+CN_NUTS_C_WA2,Children underweight,ET2005DHS,2005,Region,Amhara,42.7,544
+CN_NUTS_C_WA2,Children underweight,ET2005DHS,2005,Region,Oromia,29.2,826
+CN_NUTS_C_WA2,Children underweight,ET2005DHS,2005,Region,Somali,44.1,250
+CN_NUTS_C_WA2,Children underweight,ET2005DHS,2005,Region,Benishangul-Gumuz,41.6,309
+CN_NUTS_C_WA2,Children underweight,ET2005DHS,2005,Region,SNNPR,29.4,722
+CN_NUTS_C_WA2,Children underweight,ET2005DHS,2005,Region,Gambela,19.3,190
+CN_NUTS_C_WA2,Children underweight,ET2005DHS,2005,Region,Harari,22.1,230
+CN_NUTS_C_WA2,Children underweight,ET2005DHS,2005,Region,Addis Ababa,9.7,170
+CN_NUTS_C_WA2,Children underweight,ET2005DHS,2005,Region,Dire Dawa,26.3,183
+CN_NUTS_C_WA2,Children underweight,ET2011DHS,2011,Total,Total,28.7,10282
+CN_NUTS_C_WA2,Children underweight,ET2011DHS,2011,Residence,Urban,16.3,1655
+CN_NUTS_C_WA2,Children underweight,ET2011DHS,2011,Residence,Rural,30.4,8627
+CN_NUTS_C_WA2,Children underweight,ET2011DHS,2011,Wealth quintile,Lowest,35.6,3166
+CN_NUTS_C_WA2,Children underweight,ET2011DHS,2011,Wealth quintile,Second,33.2,1878
+CN_NUTS_C_WA2,Children underweight,ET2011DHS,2011,Wealth quintile,Middle,28.8,1707
+CN_NUTS_C_WA2,Children underweight,ET2011DHS,2011,Wealth quintile,Fourth,25.8,1717
+CN_NUTS_C_WA2,Children underweight,ET2011DHS,2011,Wealth quintile,Highest,15.1,1814
+CN_NUTS_C_WA2,Children underweight,ET2011DHS,2011,Region,Tigray,35.1,1140
+CN_NUTS_C_WA2,Children underweight,ET2011DHS,2011,Region,Afar,40.2,962
+CN_NUTS_C_WA2,Children underweight,ET2011DHS,2011,Region,Amhara,33.4,1120
+CN_NUTS_C_WA2,Children underweight,ET2011DHS,2011,Region,Oromia,26.0,1619
+CN_NUTS_C_WA2,Children underweight,ET2011DHS,2011,Region,Somali,33.5,798
+CN_NUTS_C_WA2,Children underweight,ET2011DHS,2011,Region,Benishangul-Gumuz,31.9,893
+CN_NUTS_C_WA2,Children underweight,ET2011DHS,2011,Region,SNNPR,28.3,1477
+CN_NUTS_C_WA2,Children underweight,ET2011DHS,2011,Region,Gambela,20.7,735
+CN_NUTS_C_WA2,Children underweight,ET2011DHS,2011,Region,Harari,21.5,537
+CN_NUTS_C_WA2,Children underweight,ET2011DHS,2011,Region,Addis Ababa,6.4,357
+CN_NUTS_C_WA2,Children underweight,ET2011DHS,2011,Region,Dire Dawa,27.6,644
+CN_NUTS_C_WA2,Children underweight,ET2016DHS,2016,Total,Total,23.6,9657
+CN_NUTS_C_WA2,Children underweight,ET2016DHS,2016,Residence,Urban,13.4,1768
+CN_NUTS_C_WA2,Children underweight,ET2016DHS,2016,Residence,Rural,24.8,7889
+CN_NUTS_C_WA2,Children underweight,ET2016DHS,2016,Wealth quintile,Lowest,30.7,3506
+CN_NUTS_C_WA2,Children underweight,ET2016DHS,2016,Wealth quintile,Second,27.0,1663
+CN_NUTS_C_WA2,Children underweight,ET2016DHS,2016,Wealth quintile,Middle,23.0,1367
+CN_NUTS_C_WA2,Children underweight,ET2016DHS,2016,Wealth quintile,Fourth,18.0,1238
+CN_NUTS_C_WA2,Children underweight,ET2016DHS,2016,Wealth quintile,Highest,14.4,1883
+CN_NUTS_C_WA2,Children underweight,ET2016DHS,2016,Region,Tigray,23.0,993
+CN_NUTS_C_WA2,Children underweight,ET2016DHS,2016,Region,Afar,36.2,905
+CN_NUTS_C_WA2,Children underweight,ET2016DHS,2016,Region,Amhara,28.4,964
+CN_NUTS_C_WA2,Children underweight,ET2016DHS,2016,Region,Oromia,22.5,1486
+CN_NUTS_C_WA2,Children underweight,ET2016DHS,2016,Region,Somali,28.7,1276
+CN_NUTS_C_WA2,Children underweight,ET2016DHS,2016,Region,Benishangul-Gumuz,34.3,775
+CN_NUTS_C_WA2,Children underweight,ET2016DHS,2016,Region,SNNPR,21.1,1235
+CN_NUTS_C_WA2,Children underweight,ET2016DHS,2016,Region,Gambela,19.4,614
+CN_NUTS_C_WA2,Children underweight,ET2016DHS,2016,Region,Harari,20.0,496
+CN_NUTS_C_WA2,Children underweight,ET2016DHS,2016,Region,Addis Ababa,5.0,429
+CN_NUTS_C_WA2,Children underweight,ET2016DHS,2016,Region,Dire Dawa,26.2,484
+CN_NUTS_C_WA2,Children underweight,ET2019DHS,2019,Total,Total,21.3,5447
+CN_NUTS_C_WA2,Children underweight,ET2019DHS,2019,Residence,Urban,15.1,1248
+CN_NUTS_C_WA2,Children underweight,ET2019DHS,2019,Residence,Rural,23.4,4199
+CN_NUTS_C_WA2,Children underweight,ET2019DHS,2019,Wealth quintile,Lowest,30.2,1814
+CN_NUTS_C_WA2,Children underweight,ET2019DHS,2019,Wealth quintile,Second,23.1,970
+CN_NUTS_C_WA2,Children underweight,ET2019DHS,2019,Wealth quintile,Middle,22.0,779
+CN_NUTS_C_WA2,Children underweight,ET2019DHS,2019,Wealth quintile,Fourth,17.0,704
+CN_NUTS_C_WA2,Children underweight,ET2019DHS,2019,Wealth quintile,Highest,11.5,1180
+CN_NUTS_C_WA2,Children underweight,ET2019DHS,2019,Region,Tigray,30.5,452
+CN_NUTS_C_WA2,Children underweight,ET2019DHS,2019,Region,Afar,31.1,598
+CN_NUTS_C_WA2,Children underweight,ET2019DHS,2019,Region,Amhara,27.1,498
+CN_NUTS_C_WA2,Children underweight,ET2019DHS,2019,Region,Oromia,16.3,707
+CN_NUTS_C_WA2,Children underweight,ET2019DHS,2019,Region,Somali,31.9,574
+CN_NUTS_C_WA2,Children underweight,ET2019DHS,2019,Region,Benishangul-Gumuz,32.0,490
+CN_NUTS_C_WA2,Children underweight,ET2019DHS,2019,Region,SNNPR,20.3,652
+CN_NUTS_C_WA2,Children underweight,ET2019DHS,2019,Region,Gambela,17.6,415
+CN_NUTS_C_WA2,Children underweight,ET2019DHS,2019,Region,Harari,20.2,418
+CN_NUTS_C_WA2,Children underweight,ET2019DHS,2019,Region,Addis Ababa,4.9,279
+CN_NUTS_C_WA2,Children underweight,ET2019DHS,2019,Region,Dire Dawa,15.8,364
+CN_NUTS_C_WA2,Children underweight,ET2024DHS,2024,Total,Total,18.3,6451
+CN_NUTS_C_WA2,Children underweight,ET2024DHS,2024,Residence,Urban,15.5,1756
+CN_NUTS_C_WA2,Children underweight,ET2024DHS,2024,Residence,Rural,19.4,4695
+CN_NUTS_C_WA2,Children underweight,ET2024DHS,2024,Wealth quintile,Lowest,26.4,2385
+CN_NUTS_C_WA2,Children underweight,ET2024DHS,2024,Wealth quintile,Second,19.0,1200
+CN_NUTS_C_WA2,Children underweight,ET2024DHS,2024,Wealth quintile,Middle,16.6,943
+CN_NUTS_C_WA2,Children underweight,ET2024DHS,2024,Wealth quintile,Fourth,14.4,824
+CN_NUTS_C_WA2,Children underweight,ET2024DHS,2024,Wealth quintile,Highest,12.8,1099
+CN_NUTS_C_WA2,Children underweight,ET2024DHS,2024,Region,Tigray,20.0,510
+CN_NUTS_C_WA2,Children underweight,ET2024DHS,2024,Region,Afar,38.9,609
+CN_NUTS_C_WA2,Children underweight,ET2024DHS,2024,Region,Amhara,21.5,511
+CN_NUTS_C_WA2,Children underweight,ET2024DHS,2024,Region,Oromia,15.6,666
+CN_NUTS_C_WA2,Children underweight,ET2024DHS,2024,Region,Somali,25.6,740
+CN_NUTS_C_WA2,Children underweight,ET2024DHS,2024,Region,Benishangul-Gumuz,29.9,376
+CN_NUTS_C_WA2,Children underweight,ET2024DHS,2024,Region,SNNPR,17.3,1846
+CN_NUTS_C_WA2,Children underweight,ET2024DHS,2024,Region,Sidama,15.4,401
+CN_NUTS_C_WA2,Children underweight,ET2024DHS,2024,Region,Central Ethiopia,13.6,455
+CN_NUTS_C_WA2,Children underweight,ET2024DHS,2024,Region,South West Ethiopia,20.4,422
+CN_NUTS_C_WA2,Children underweight,ET2024DHS,2024,Region,South Ethiopia,18.9,568
+CN_NUTS_C_WA2,Children underweight,ET2024DHS,2024,Region,Gambela,14.6,357
+CN_NUTS_C_WA2,Children underweight,ET2024DHS,2024,Region,Harari,15.0,301
+CN_NUTS_C_WA2,Children underweight,ET2024DHS,2024,Region,Addis Ababa,6.8,255
+CN_NUTS_C_WA2,Children underweight,ET2024DHS,2024,Region,Dire Dawa,19.5,280
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2011DHS,2011,Total,Total,4.4,2850
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2011DHS,2011,Residence,Urban,10.1,511
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2011DHS,2011,Residence,Rural,3.5,2339
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2011DHS,2011,Wealth quintile,Lowest,1.3,837
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2011DHS,2011,Wealth quintile,Second,4.4,526
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2011DHS,2011,Wealth quintile,Middle,2.7,457
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2011DHS,2011,Wealth quintile,Fourth,3.7,450
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2011DHS,2011,Wealth quintile,Highest,11.6,580
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2011DHS,2011,Region,Tigray,5.2,313
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2011DHS,2011,Region,Afar,4.7,229
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2011DHS,2011,Region,Amhara,2.0,326
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2011DHS,2011,Region,Oromia,5.9,443
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2011DHS,2011,Region,Somali,2.2,218
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2011DHS,2011,Region,Benishangul-Gumuz,5.0,250
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2011DHS,2011,Region,SNNPR,3.3,403
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2011DHS,2011,Region,Gambela,9.7,198
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2011DHS,2011,Region,Harari,6.0,179
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2011DHS,2011,Region,Addis Ababa,8.5,118
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2011DHS,2011,Region,Dire Dawa,12.0,173
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2016DHS,2016,Total,Total,12.5,2822
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2016DHS,2016,Residence,Urban,28.1,588
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2016DHS,2016,Residence,Rural,10.3,2234
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2016DHS,2016,Wealth quintile,Lowest,6.5,951
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2016DHS,2016,Wealth quintile,Second,10.1,474
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2016DHS,2016,Wealth quintile,Middle,11.8,423
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2016DHS,2016,Wealth quintile,Fourth,12.6,347
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2016DHS,2016,Wealth quintile,Highest,25.6,627
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2016DHS,2016,Region,Tigray,12.1,316
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2016DHS,2016,Region,Afar,2.6,254
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2016DHS,2016,Region,Amhara,2.9,260
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2016DHS,2016,Region,Oromia,16.3,422
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2016DHS,2016,Region,Somali,2.8,348
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2016DHS,2016,Region,Benishangul-Gumuz,19.9,224
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2016DHS,2016,Region,SNNPR,11.8,344
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2016DHS,2016,Region,Gambela,13.1,186
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2016DHS,2016,Region,Harari,16.4,164
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2016DHS,2016,Region,Addis Ababa,36.5,149
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2016DHS,2016,Region,Dire Dawa,15.4,155
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2019DHS,2019,Total,Total,13.5,1465
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2019DHS,2019,Residence,Urban,16.4,384
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2019DHS,2019,Residence,Rural,12.4,1081
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2019DHS,2019,Wealth quintile,Lowest,6.4,444
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2019DHS,2019,Wealth quintile,Second,10.3,237
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2019DHS,2019,Wealth quintile,Middle,15.4,215
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2019DHS,2019,Wealth quintile,Fourth,14.7,198
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2019DHS,2019,Wealth quintile,Highest,20.4,371
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2019DHS,2019,Region,Tigray,20.2,122
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2019DHS,2019,Region,Afar,4.5,151
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2019DHS,2019,Region,Amhara,6.8,157
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2019DHS,2019,Region,Oromia,19.5,173
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2019DHS,2019,Region,Somali,1.2,133
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2019DHS,2019,Region,Benishangul-Gumuz,12.3,131
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2019DHS,2019,Region,SNNPR,9.4,171
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2019DHS,2019,Region,Gambela,8.6,114
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2019DHS,2019,Region,Harari,18.2,107
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2019DHS,2019,Region,Addis Ababa,29.1,91
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2019DHS,2019,Region,Dire Dawa,16.1,115
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2024DHS,2024,Total,Total,16.2,3458
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2024DHS,2024,Residence,Urban,26.4,1010
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2024DHS,2024,Residence,Rural,12.1,2448
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2024DHS,2024,Wealth quintile,Lowest,7.1,1210
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2024DHS,2024,Wealth quintile,Second,7.8,618
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2024DHS,2024,Wealth quintile,Middle,14.6,487
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2024DHS,2024,Wealth quintile,Fourth,16.0,472
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2024DHS,2024,Wealth quintile,Highest,35.6,671
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2024DHS,2024,Region,Tigray,8.1,317
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2024DHS,2024,Region,Afar,3.8,341
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2024DHS,2024,Region,Amhara,15.8,263
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2024DHS,2024,Region,Oromia,17.1,356
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2024DHS,2024,Region,Somali,6.0,332
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2024DHS,2024,Region,Benishangul-Gumuz,15.4,221
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2024DHS,2024,Region,SNNPR,13.2,963
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2024DHS,2024,Region,Sidama,10.7,227
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2024DHS,2024,Region,Central Ethiopia,16.7,257
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2024DHS,2024,Region,South West Ethiopia,13.8,219
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2024DHS,2024,Region,South Ethiopia,12.0,260
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2024DHS,2024,Region,Gambela,14.2,203
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2024DHS,2024,Region,Harari,32.0,142
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2024DHS,2024,Region,Addis Ababa,43.5,166
+CN_IYCF_C_4FA,Children 6-23 months fed 5+ food groups,ET2024DHS,2024,Region,Dire Dawa,24.8,154
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2000DHS,2000,Total,Total,30.1,13606
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2000DHS,2000,Residence,Urban,23.2,4236
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2000DHS,2000,Residence,Rural,31.8,9370
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2000DHS,2000,Wealth quintile,Lowest,31.8,1863
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2000DHS,2000,Wealth quintile,Second,32.3,2006
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2000DHS,2000,Wealth quintile,Middle,32.6,2424
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2000DHS,2000,Wealth quintile,Fourth,31.4,2341
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2000DHS,2000,Wealth quintile,Highest,24.6,4972
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2000DHS,2000,Region,Tigray,34.9,1158
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2000DHS,2000,Region,Afar,42.0,752
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2000DHS,2000,Region,Amhara,31.4,1692
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2000DHS,2000,Region,Oromia,28.7,2228
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2000DHS,2000,Region,Somali,48.3,708
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2000DHS,2000,Region,Benishangul-Gumuz,38.1,849
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2000DHS,2000,Region,SNNPR,30.7,1760
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2000DHS,2000,Region,Gambela,38.7,782
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2000DHS,2000,Region,Harari,25.2,806
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2000DHS,2000,Region,Addis Ababa,17.9,1921
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2000DHS,2000,Region,Dire Dawa,27.2,950
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2005DHS,2005,Total,Total,26.5,5988
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2005DHS,2005,Residence,Urban,18.8,1955
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2005DHS,2005,Residence,Rural,28.3,4033
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2005DHS,2005,Wealth quintile,Lowest,29.9,1169
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2005DHS,2005,Wealth quintile,Second,30.2,877
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2005DHS,2005,Wealth quintile,Middle,29.3,836
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2005DHS,2005,Wealth quintile,Fourth,26.6,815
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2005DHS,2005,Wealth quintile,Highest,19.5,2291
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2005DHS,2005,Region,Tigray,37.5,524
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2005DHS,2005,Region,Afar,33.0,329
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2005DHS,2005,Region,Amhara,27.0,821
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2005DHS,2005,Region,Oromia,24.3,902
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2005DHS,2005,Region,Somali,34.9,272
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2005DHS,2005,Region,Benishangul-Gumuz,32.9,361
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2005DHS,2005,Region,SNNPR,26.7,910
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2005DHS,2005,Region,Gambela,38.5,327
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2005DHS,2005,Region,Harari,20.6,376
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2005DHS,2005,Region,Addis Ababa,15.4,803
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2005DHS,2005,Region,Dire Dawa,24.2,363
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2011DHS,2011,Total,Total,26.9,14381
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2011DHS,2011,Residence,Urban,20.1,4752
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2011DHS,2011,Residence,Rural,29.1,9629
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2011DHS,2011,Wealth quintile,Lowest,32.4,3106
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2011DHS,2011,Wealth quintile,Second,31.0,2097
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2011DHS,2011,Wealth quintile,Middle,26.8,1969
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2011DHS,2011,Wealth quintile,Fourth,28.8,2198
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2011DHS,2011,Wealth quintile,Highest,19.0,5011
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2011DHS,2011,Region,Tigray,40.0,1565
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2011DHS,2011,Region,Afar,43.5,1102
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2011DHS,2011,Region,Amhara,29.8,1871
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2011DHS,2011,Region,Oromia,26.9,1872
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2011DHS,2011,Region,Somali,32.7,717
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2011DHS,2011,Region,Benishangul-Gumuz,27.8,1063
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2011DHS,2011,Region,SNNPR,20.3,1731
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2011DHS,2011,Region,Gambela,31.0,1001
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2011DHS,2011,Region,Harari,22.1,949
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2011DHS,2011,Region,Addis Ababa,14.4,1583
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2011DHS,2011,Region,Dire Dawa,24.9,927
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2016DHS,2016,Total,Total,22.4,13434
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2016DHS,2016,Residence,Urban,14.8,4667
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2016DHS,2016,Residence,Rural,24.7,8767
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2016DHS,2016,Wealth quintile,Lowest,28.1,3188
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2016DHS,2016,Wealth quintile,Second,23.6,1723
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2016DHS,2016,Wealth quintile,Middle,24.9,1742
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2016DHS,2016,Wealth quintile,Fourth,23.4,1806
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2016DHS,2016,Wealth quintile,Highest,15.9,4975
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2016DHS,2016,Region,Tigray,34.0,1500
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2016DHS,2016,Region,Afar,39.1,920
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2016DHS,2016,Region,Amhara,22.9,1564
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2016DHS,2016,Region,Oromia,24.7,1614
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2016DHS,2016,Region,Somali,31.2,1091
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2016DHS,2016,Region,Benishangul-Gumuz,20.1,937
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2016DHS,2016,Region,SNNPR,14.9,1608
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2016DHS,2016,Region,Gambela,31.8,905
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2016DHS,2016,Region,Harari,21.0,706
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2016DHS,2016,Region,Addis Ababa,13.4,1650
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2016DHS,2016,Region,Dire Dawa,22.1,939
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2024DHS,2024,Total,Total,22.3,9450
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2024DHS,2024,Residence,Urban,15.0,3438
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2024DHS,2024,Residence,Rural,26.0,6012
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2024DHS,2024,Wealth quintile,Lowest,31.6,2337
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2024DHS,2024,Wealth quintile,Second,27.7,1635
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2024DHS,2024,Wealth quintile,Middle,25.6,1509
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2024DHS,2024,Wealth quintile,Fourth,17.4,1422
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2024DHS,2024,Wealth quintile,Highest,14.1,2547
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2024DHS,2024,Region,Tigray,36.7,772
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2024DHS,2024,Region,Afar,38.7,585
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2024DHS,2024,Region,Amhara,23.7,772
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2024DHS,2024,Region,Oromia,22.8,940
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2024DHS,2024,Region,Somali,23.1,605
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2024DHS,2024,Region,Benishangul-Gumuz,24.3,539
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2024DHS,2024,Region,SNNPR,18.9,2926
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2024DHS,2024,Region,Sidama,19.3,835
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2024DHS,2024,Region,Central Ethiopia,24.4,655
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2024DHS,2024,Region,South West Ethiopia,18.3,709
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2024DHS,2024,Region,South Ethiopia,15.7,727
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2024DHS,2024,Region,Gambela,35.5,567
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2024DHS,2024,Region,Harari,17.4,479
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2024DHS,2024,Region,Addis Ababa,8.5,742
+AN_NUTS_W_THN,Women who are thin according to BMI (<18.5),ET2024DHS,2024,Region,Dire Dawa,19.1,523
+AN_ANEM_W_ANY,Women with any anemia,ET2005DHS,2005,Total,Total,26.6,5963
+AN_ANEM_W_ANY,Women with any anemia,ET2005DHS,2005,Residence,Urban,17.8,1636
+AN_ANEM_W_ANY,Women with any anemia,ET2005DHS,2005,Residence,Rural,28.2,4327
+AN_ANEM_W_ANY,Women with any anemia,ET2005DHS,2005,Wealth quintile,Lowest,31.8,1212
+AN_ANEM_W_ANY,Women with any anemia,ET2005DHS,2005,Wealth quintile,Second,30.3,951
+AN_ANEM_W_ANY,Women with any anemia,ET2005DHS,2005,Wealth quintile,Middle,26.7,931
+AN_ANEM_W_ANY,Women with any anemia,ET2005DHS,2005,Wealth quintile,Fourth,28.5,887
+AN_ANEM_W_ANY,Women with any anemia,ET2005DHS,2005,Wealth quintile,Highest,17.4,1982
+AN_ANEM_W_ANY,Women with any anemia,ET2005DHS,2005,Region,Tigray,29.3,566
+AN_ANEM_W_ANY,Women with any anemia,ET2005DHS,2005,Region,Afar,40.4,283
+AN_ANEM_W_ANY,Women with any anemia,ET2005DHS,2005,Region,Amhara,31.0,827
+AN_ANEM_W_ANY,Women with any anemia,ET2005DHS,2005,Region,Oromia,24.9,971
+AN_ANEM_W_ANY,Women with any anemia,ET2005DHS,2005,Region,Somali,39.8,257
+AN_ANEM_W_ANY,Women with any anemia,ET2005DHS,2005,Region,Benishangul-Gumuz,31.3,398
+AN_ANEM_W_ANY,Women with any anemia,ET2005DHS,2005,Region,SNNPR,23.5,1003
+AN_ANEM_W_ANY,Women with any anemia,ET2005DHS,2005,Region,Gambela,42.0,339
+AN_ANEM_W_ANY,Women with any anemia,ET2005DHS,2005,Region,Harari,22.4,345
+AN_ANEM_W_ANY,Women with any anemia,ET2005DHS,2005,Region,Addis Ababa,14.6,676
+AN_ANEM_W_ANY,Women with any anemia,ET2005DHS,2005,Region,Dire Dawa,25.8,298
+AN_ANEM_W_ANY,Women with any anemia,ET2011DHS,2011,Total,Total,16.6,15568
+AN_ANEM_W_ANY,Women with any anemia,ET2011DHS,2011,Residence,Urban,10.9,4780
+AN_ANEM_W_ANY,Women with any anemia,ET2011DHS,2011,Residence,Rural,18.3,10788
+AN_ANEM_W_ANY,Women with any anemia,ET2011DHS,2011,Wealth quintile,Lowest,20.1,3596
+AN_ANEM_W_ANY,Women with any anemia,ET2011DHS,2011,Wealth quintile,Second,18.9,2327
+AN_ANEM_W_ANY,Women with any anemia,ET2011DHS,2011,Wealth quintile,Middle,17.1,2184
+AN_ANEM_W_ANY,Women with any anemia,ET2011DHS,2011,Wealth quintile,Fourth,17.4,2402
+AN_ANEM_W_ANY,Women with any anemia,ET2011DHS,2011,Wealth quintile,Highest,11.3,5059
+AN_ANEM_W_ANY,Women with any anemia,ET2011DHS,2011,Region,Tigray,12.4,1688
+AN_ANEM_W_ANY,Women with any anemia,ET2011DHS,2011,Region,Afar,34.8,1260
+AN_ANEM_W_ANY,Women with any anemia,ET2011DHS,2011,Region,Amhara,16.6,1989
+AN_ANEM_W_ANY,Women with any anemia,ET2011DHS,2011,Region,Oromia,19.2,2068
+AN_ANEM_W_ANY,Women with any anemia,ET2011DHS,2011,Region,Somali,44.0,813
+AN_ANEM_W_ANY,Women with any anemia,ET2011DHS,2011,Region,Benishangul-Gumuz,19.1,1213
+AN_ANEM_W_ANY,Women with any anemia,ET2011DHS,2011,Region,SNNPR,11.3,1943
+AN_ANEM_W_ANY,Women with any anemia,ET2011DHS,2011,Region,Gambela,19.4,1092
+AN_ANEM_W_ANY,Women with any anemia,ET2011DHS,2011,Region,Harari,19.4,980
+AN_ANEM_W_ANY,Women with any anemia,ET2011DHS,2011,Region,Addis Ababa,9.3,1525
+AN_ANEM_W_ANY,Women with any anemia,ET2011DHS,2011,Region,Dire Dawa,28.8,997
+AN_ANEM_W_ANY,Women with any anemia,ET2016DHS,2016,Total,Total,23.6,14489
+AN_ANEM_W_ANY,Women with any anemia,ET2016DHS,2016,Residence,Urban,17.0,4709
+AN_ANEM_W_ANY,Women with any anemia,ET2016DHS,2016,Residence,Rural,25.4,9780
+AN_ANEM_W_ANY,Women with any anemia,ET2016DHS,2016,Wealth quintile,Lowest,34.3,3649
+AN_ANEM_W_ANY,Women with any anemia,ET2016DHS,2016,Wealth quintile,Second,25.3,1957
+AN_ANEM_W_ANY,Women with any anemia,ET2016DHS,2016,Wealth quintile,Middle,23.7,1903
+AN_ANEM_W_ANY,Women with any anemia,ET2016DHS,2016,Wealth quintile,Fourth,21.0,1948
+AN_ANEM_W_ANY,Women with any anemia,ET2016DHS,2016,Wealth quintile,Highest,17.4,5032
+AN_ANEM_W_ANY,Women with any anemia,ET2016DHS,2016,Region,Tigray,19.7,1599
+AN_ANEM_W_ANY,Women with any anemia,ET2016DHS,2016,Region,Afar,44.7,1039
+AN_ANEM_W_ANY,Women with any anemia,ET2016DHS,2016,Region,Amhara,17.2,1688
+AN_ANEM_W_ANY,Women with any anemia,ET2016DHS,2016,Region,Oromia,27.3,1802
+AN_ANEM_W_ANY,Women with any anemia,ET2016DHS,2016,Region,Somali,59.5,1262
+AN_ANEM_W_ANY,Women with any anemia,ET2016DHS,2016,Region,Benishangul-Gumuz,19.2,1038
+AN_ANEM_W_ANY,Women with any anemia,ET2016DHS,2016,Region,SNNPR,22.5,1760
+AN_ANEM_W_ANY,Women with any anemia,ET2016DHS,2016,Region,Gambela,26.1,985
+AN_ANEM_W_ANY,Women with any anemia,ET2016DHS,2016,Region,Harari,27.7,750
+AN_ANEM_W_ANY,Women with any anemia,ET2016DHS,2016,Region,Addis Ababa,16.0,1613
+AN_ANEM_W_ANY,Women with any anemia,ET2016DHS,2016,Region,Dire Dawa,30.1,953

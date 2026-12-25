@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Enset, climate and nutrition in Ethiopia</title>
+<meta name="description" content="Open data on climate projections, enset landrace diversity and nutrition in Ethiopia">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='8' cy='8' r='7' fill='%23257de0'/></svg>">
+<style>
+:root{color-scheme:light;--page:#f9f9f9;--surface:#fff;--ink:#191919;--ink2:#666;--grid:#e7e7e7;--axis:#c2c2c2;--border:rgba(11,11,11,.10);--s1:#257de0;--s2:#f47230;
+--q1:#cce3fd;--q2:#9dc8f7;--q3:#519ced;--q4:#2370cd;--q5:#0e3d7e;--neg:#ec4647;--mid:#dcdcdc}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--page:#0b0b0b;--surface:#191919;--ink:#efefef;--ink2:#9c9c9c;--grid:#303030;--axis:#474747;--border:rgba(255,255,255,.10);--s1:#338ced;--s2:#e76624;
+--q1:#0e3d7e;--q2:#1757ac;--q3:#257de0;--q4:#6aabf1;--q5:#cce3fd;--neg:#eb6263;--mid:#474747}}
+*{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+main,header,footer{max-width:1160px;margin:auto;padding:0 20px}header{padding-top:36px}h1{font-size:30px;line-height:1.2;margin:0 0 8px}h2{font-size:22px;margin:44px 0 4px}h3{font-size:16px;margin:0 0 2px}
+p{max-width:74ch;margin:6px 0 12px}.sub,.note,footer{color:var(--ink2);font-size:14px}a{color:var(--s1)}nav a{margin-right:18px;font-size:15px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:22px 0}.card{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:16px;min-width:0}
+.kpis b{display:block;font-size:28px;font-weight:600;line-height:1.25}.kpis span{font-size:14px;color:var(--ink2)}
+.controls{display:flex;flex-wrap:wrap;gap:12px;margin:14px 0}label{font-size:13px;color:var(--ink2);display:flex;flex-direction:column;gap:3px}label.ck{flex-direction:row;align-items:center;align-self:end;padding-bottom:8px;gap:6px}
+select,input[type=search]{font:inherit;font-size:15px;padding:6px 8px;border:1px solid var(--axis);border-radius:6px;background:var(--surface);color:var(--ink);max-width:100%}
+.two{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:14px}.half{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}@media(max-width:820px){.two,.half{grid-template-columns:minmax(0,1fr)}}
+svg{display:block;width:100%;height:auto}svg text{fill:var(--ink2);font-size:12px}svg text.v{fill:var(--ink);paint-order:stroke;stroke:var(--surface);stroke-width:4px;stroke-linejoin:round}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--ink2);margin-top:8px}.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.wd{cursor:pointer}.wd:hover,.wd.sel{stroke:var(--ink);stroke-width:1.6}
+#tip{position:fixed;pointer-events:none;background:var(--surface);color:var(--ink);border:1px solid var(--axis);border-radius:8px;padding:8px 10px;font-size:13px;line-height:1.4;max-width:260px;box-shadow:0 4px 14px rgba(0,0,0,.15);display:none;z-index:9;white-space:pre-line}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;padding:7px 10px 7px 0;border-bottom:1px solid var(--grid);vertical-align:top}th{color:var(--ink2);font-weight:600}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+details{margin-top:12px;font-size:14px}summary{cursor:pointer;color:var(--ink2)}footer{padding:30px 20px 50px}dl{display:grid;grid-template-columns:auto auto;gap:2px 12px;font-size:14px;margin:8px 0 14px}dt{color:var(--ink2)}dd{margin:0;text-align:right}
+</style></head><body>
+<header><h1>Enset, climate and nutrition in Ethiopia</h1>
+<p>Open data on three linked questions: how the climate of each woreda may change, how much enset diversity farmers keep, and where diets fall short. Prototype by Temesgen Magule Olango.</p>
+<nav><a href="#climate">Climate</a><a href="#diversity">Diversity</a><a href="#nutrition">Nutrition</a><a href="#data">Data and limits</a></nav>
+<div class="kpis" id="kpis"></div></header>
+<main>
+<section id="climate"><h2>Climate projections by woreda</h2>
+<p>Change from the 1970–2000 average. Maps show the median of five CMIP6 climate models. Select a woreda to see each model.</p>
+<div class="controls"><label>Map<select id="layer"><option value="t">Warming (°C)</option><option value="p">Rainfall change (%)</option><option value="a">Do models agree on rainfall?</option></select></label>
+<label>Emissions<select id="ssp"><option value="ssp245">Lower (SSP2-4.5)</option><option value="ssp585">Higher (SSP5-8.5)</option></select></label>
+<label>Period<select id="per"><option>2021-2040</option><option selected>2041-2060</option></select></label>
+<label>Find a woreda<input id="find" type="search" list="wl" placeholder="e.g. Cheha"><datalist id="wl"></datalist><span id="fmsg" role="status"></span></label>
+<label class="ck"><input type="checkbox" id="rec" checked>Open enset records</label></div>
+<div class="two"><div class="card"><svg id="map" role="img" aria-label="Map of Ethiopian woredas"></svg><div class="legend" id="mapleg"></div></div>
+<div class="card" id="detail" aria-live="polite"></div></div>
+<details class="card"><summary>Regional table for this selection</summary><div class="tw" id="regtab"></div></details></section>
+
+<section id="diversity"><h2>Enset landrace diversity</h2>
+<p id="divtext"></p>
+<div class="half"><div class="card"><h3>Landraces recorded in each kebele</h3><div class="sub">Number of locally named landraces, 9–21 farms surveyed per kebele</div><svg id="keb" role="img" aria-label="Bar chart of landraces per kebele"></svg></div>
+<div class="card"><h3>What farmers report about common landraces</h3><div class="controls" style="margin:6px 0"><label>Trait<select id="trait"><option value="suited_drought_perc">Suited to drought</option><option value="disease_tolerant_perc">Tolerant to Xanthomonas wilt</option><option value="suited_poorsoil_perc">Suited to poor soil</option><option value="suited_frost_perc">Withstands frost</option><option value="use_amicho_perc">Used for amicho</option><option value="use_medicinal_perc">Medicinal use</option></select></label></div>
+<div class="sub">Share of reporting farmers (%), 15 landraces with the most reports</div><svg id="tr" role="img" aria-label="Bar chart of landrace traits"></svg></div></div>
+<p class="note">These are farmers’ reports, not field trials. One name can cover several genotypes, and one genotype can have several names.</p></section>
+
+<section id="nutrition"><h2>Nutrition</h2><p>National household surveys show how undernutrition and children’s diets have changed, and how much regions differ.</p>
+<div class="controls"><label>Indicator<select id="ind"><option value="CN_NUTS_C_HA2">Children under 5 who are stunted</option><option value="CN_IYCF_C_4FA">Children 6–23 months fed 5+ food groups</option><option value="CN_NUTS_C_WH2">Children under 5 who are wasted</option><option value="CN_NUTS_C_WA2">Children under 5 who are underweight</option><option value="AN_NUTS_W_THN">Women who are thin (BMI below 18.5)</option><option value="AN_ANEM_W_ANY">Women with anaemia</option></select></label></div>
+<div class="half"><div class="card"><h3>Ethiopia over time (%)</h3><svg id="line" role="img" aria-label="Line chart of the national value over time"></svg></div>
+<div class="card"><h3 id="regh"></h3><svg id="reg" role="img" aria-label="Bar chart of regions"></svg></div></div>
+<details class="card"><summary>Table by region and survey</summary><div class="tw" id="nuttab"></div></details></section>
+
+<section id="data"><h2>Data and limits</h2>
+<div class="card tw"><table><thead><tr><th>Dataset</th><th>Used for</th><th>Status</th><th>Terms</th></tr></thead><tbody id="cat"></tbody></table></div>
+<h3 style="margin-top:22px">What this dashboard does not show</h3>
+<ul style="max-width:74ch;padding-left:20px"><li>It does not map where enset will grow. The maps show climate change, not crop suitability.</li>
+<li>Open enset records are few and unevenly collected. A woreda without a dot may still grow enset.</li>
+<li>Climate values are averages over each woreda, from data at about 9 km resolution. Steep woredas contain several climates.</li>
+<li>Regional nutrition figures should not be read as woreda values. Small regional samples carry wide uncertainty.</li>
+<li>Boundaries come from UN OCHA and do not imply any position on contested areas.</li></ul>
+<p>Download the tidy tables: <a href="https://github.com/olangotemesgen/enset-climate-nutrition-dashboard/tree/main/data">data folder</a>. The code that builds them is in the same repository.</p></section>
+</main>
+<footer>Climate: WorldClim 2.1 and CMIP6. Diversity: Blomme et al. 2023. Enset records: GBIF. Nutrition: The DHS Program. Boundaries: UN OCHA. Data retrieved December 2026.</footer>
+<div id="tip"></div>
+<script>
+const $=i=>document.getElementById(i),NS='http://www.w3.org/2000/svg';
+const el=(t,a,p,txt)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;p&&p.append(e);return e};
+const h=(t,txt,p,c)=>{const e=document.createElement(t);if(txt!=null)e.textContent=txt;if(c)e.className=c;p&&p.append(e);return e};
+const med=a=>{const s=a.filter(x=>x!=null).sort((x,y)=>x-y),n=s.length;return n%2?s[n>>1]:(s[n/2-1]+s[n/2])/2};
+const sg=(x,d)=>(x>0?'+':x<0?'−':'')+Math.abs(x).toFixed(d);
+const tip=(e,f)=>{e.addEventListener('pointermove',v=>{const t=$('tip');t.textContent=f();t.style.display='block';t.style.left=Math.min(v.clientX+14,innerWidth-t.offsetWidth-8)+'px';t.style.top=Math.min(v.clientY+14,innerHeight-t.offsetHeight-8)+'px'});e.addEventListener('pointerleave',()=>$('tip').style.display='none')};
+const table=(box,head,rows)=>{box.replaceChildren();const t=h('table',null,box),r=h('tr',null,h('thead',null,t));head.forEach((x,i)=>h('th',x,r,i?'n':''));const b=h('tbody',null,t);rows.forEach(q=>{const r=h('tr',null,b);q.forEach((x,i)=>h('td',x,r,i?'n':''))})};
+function bars(svg,items,{max,ref,left=128,fmt=x=>x}={}){svg.replaceChildren();const W=480,rh=23,top=ref?22:6,H=top+items.length*rh+6,X=v=>left+v/max*(W-left-44);svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
+ items.forEach((d,i)=>{const y=top+i*rh,g=el('g',{},svg);el('rect',{x:0,y,width:W,height:rh,fill:'transparent'},g);el('text',{x:left-8,y:y+15,'text-anchor':'end'},g,d.k);
+  const w=X(d.v)-left,r=Math.min(4,w);if(w>0)el('path',{d:`M${left} ${y+4}h${w-r}q${r} 0 ${r} ${r}v${14-2*r}q0 ${r} ${-r} ${r}h${r-w}z`,fill:'var(--s1)'},g);
+  tip(g,()=>d.t)});
+ el('line',{x1:left,x2:left,y1:top,y2:H-6,stroke:'var(--axis)'},svg);
+ if(ref){el('line',{x1:X(ref.v),x2:X(ref.v),y1:top-4,y2:H-6,stroke:'var(--ink2)','stroke-width':1.5,'stroke-dasharray':'6 4'},svg);el('text',{x:X(ref.v),y:12,'text-anchor':'middle'},svg,ref.k)}
+ items.forEach((d,i)=>el('text',{x:X(d.v)+6,y:top+i*rh+15,class:'v','pointer-events':'none'},svg,fmt(d.v)))}
+Promise.all(['climate','diversity','nutrition','summary'].map(f=>fetch(`data/${f}.json`).then(r=>{if(!r.ok)throw Error(f);return r.json()}))).then(([C,D,N,S])=>{
+ const nat=(i,y)=>N.find(d=>d.indicator_id==i&&d.group=='Total'&&d.year==y).value_pct;
+ const all=med(C.w.map(w=>med(w.d['ssp585|2041-2060'][0])));
+ [[S.woredas.toLocaleString('en'),'woredas with climate projections'],[sg(all,1)+' °C','typical woreda warming by 2041–2060, higher emissions'],[D.landraces,'named enset landraces on '+D.households+' farms'],[nat('CN_NUTS_C_HA2',2024)+'%','of children under 5 stunted, 2024–25'],[nat('CN_IYCF_C_4FA',2024)+'%','of children 6–23 months fed 5+ food groups, 2024–25']].forEach(([a,b])=>{const c=h('div',null,$('kpis'),'card');h('b',a,c);h('span',b,c)});
+ // map
+ const W=760,x0=32.9,y1=15.0,k=W/15.2,kc=k/Math.cos(9*Math.PI/180),px=x=>((x-x0)*k).toFixed(1),py=y=>((y1-y)*kc).toFixed(1),svg=$('map');
+ svg.setAttribute('viewBox',`0 0 ${W} ${Math.ceil(11.8*kc)}`);
+ const path=s=>s.map(r=>'M'+r.map(q=>px(q[0])+' '+py(q[1])).join('L')+'Z').join('');
+ const Q=['--q1','--q2','--q3','--q4','--q5'];
+ const L={t:{b:[1,1.25,1.5,1.75],c:Q,l:['below 1.0','1.0–1.25','1.25–1.5','1.5–1.75','1.75 °C or more']},p:{b:[0,5,10,15],c:['--neg','--q1','--q2','--q3','--q5'],l:['drier','0–5% wetter','5–10%','10–15%','15% or more']},a:{b:[2,4],c:['--neg','--mid','--q3'],l:['4–5 of 5 models drier','models disagree','4–5 of 5 models wetter']}};
+ const key=()=>$('ssp').value+'|'+$('per').value,wet=w=>w.d[key()][1].filter(x=>x>0).length;
+ const val=w=>{const l=$('layer').value;return l=='a'?wet(w):med(w.d[key()][l=='t'?0:1])};
+ const G=el('g',{'stroke':'var(--surface)','stroke-width':.4},svg);let sel=null;
+ C.w.forEach(w=>{w.e=el('path',{d:path(w.s),class:'wd','fill-rule':'evenodd'},G);tip(w.e,()=>`${w.n}, ${w.r}\nWarming ${sg(med(w.d[key()][0]),1)} °C\nRainfall ${sg(med(w.d[key()][1]),0)}% (${wet(w)} of 5 models wetter)`+(w.g?`\nOpen enset records: ${w.g}`:''));w.e.onclick=()=>pick(w)});
+ const R=el('g',{fill:'none',stroke:'var(--ink)','stroke-width':.9,'stroke-opacity':.55,'pointer-events':'none'},svg);C.regions.forEach(r=>el('path',{d:path(r)},R));
+ const P=el('g',{'pointer-events':'none'},svg);C.w.filter(w=>w.g).forEach(w=>{const b=w.e.getBBox();el('circle',{cx:b.x+b.width/2,cy:b.y+b.height/2,r:3.5+Math.sqrt(w.g)*1.1,fill:'var(--s2)',stroke:'var(--surface)','stroke-width':2},P)});
+ const strip=(box,title,v,lo,hi,u,d)=>{h('h3',title,box);const s=el('svg',{viewBox:'0 0 320 62',role:'img','aria-label':title+': '+C.models.map((m,i)=>m+' '+sg(v[i],d)+u).join(', ')},box),X=x=>16+(x-lo)/(hi-lo)*288;el('line',{x1:16,x2:304,y1:26,y2:26,stroke:'var(--axis)'},s);
+  const step=(hi-lo)/4;for(let i=0;i<5;i++){const t=lo+i*step;el('line',{x1:X(t),x2:X(t),y1:23,y2:29,stroke:'var(--axis)'},s);el('text',{x:X(t),y:50,'text-anchor':i==0?'start':i==4?'end':'middle',dx:i==0?-14:i==4?14:0},s,sg(t,d?1:0)+u)}
+  v.forEach((x,i)=>tip(el('circle',{cx:X(x),cy:26,r:6,fill:'var(--s1)',stroke:'var(--surface)','stroke-width':2},s),()=>`${C.models[i]}: ${sg(x,d)}${u}`))};
+ function pick(w){sel&&sel.e.classList.remove('sel');sel=w;w.e.classList.add('sel');w.e.parentNode.append(w.e);detail()}
+ function detail(){const b=$('detail'),w=sel;b.replaceChildren();h('h3',w.n,b);h('div',`${w.z}, ${w.r}`,b,'sub');const d=h('dl',null,b);[['Average altitude',w.alt.toLocaleString('en')+' m'],['Temperature, 1970–2000',w.t.toFixed(1)+' °C'],['Rainfall, 1970–2000',w.p.toLocaleString('en')+' mm a year'],['Open enset records',w.g]].forEach(([a,c])=>{h('dt',a,d);h('dd',c,d)});
+  const [t,p]=w.d[key()];strip(b,'Warming, five models',t,0,4,' °C',1);strip(b,'Rainfall change, five models',p,-40,80,'%',0);const n=wet(w);h('p',n>=4?`${n} of 5 models project more rain.`:n<=1?`${5-n} of 5 models project less rain.`:'Models disagree on whether rainfall will rise or fall.',b,'note')}
+ function draw(){const l=L[$('layer').value];C.w.forEach(w=>{const v=val(w);w.e.style.fill=`var(${l.c[l.b.filter(b=>v>=b).length]})`});P.style.display=$('rec').checked?'':'none';
+  const g=$('mapleg');g.replaceChildren();l.l.forEach((t,i)=>{const s=h('span',null,g);const q=h('i',null,s);q.style.background=`var(${l.c[i]})`;s.append(t)});if($('rec').checked){const s=h('span',null,g),q=h('i',null,s);q.style.cssText='background:var(--s2);border-radius:50%';s.append('open enset records, larger = more')}
+  const by={};C.w.forEach(w=>(by[w.r]??=[]).push(w));table($('regtab'),['Region','Woredas','Median warming (°C)','Median rainfall change (%)','Woredas where models disagree on rainfall'],Object.entries(by).sort().map(([r,a])=>[r,a.length,sg(med(a.map(w=>med(w.d[key()][0]))),2),sg(med(a.map(w=>med(w.d[key()][1]))),1),a.filter(w=>[2,3].includes(wet(w))).length]));detail()}
+ C.w.map(w=>[`${w.n} (${w.z}, ${w.r})`,w]).sort((a,b)=>a[0]<b[0]?-1:1).forEach(([n,w])=>{w.l=n;const o=h('option',null,$('wl'));o.value=n});
+ $('find').onchange=e=>{const q=e.target.value.trim().toLowerCase();if(!q)return;const w=C.w.find(w=>w.l.toLowerCase()==q)||C.w.find(w=>w.n.toLowerCase()==q)||C.w.find(w=>w.n.toLowerCase().startsWith(q));$('fmsg').textContent=w?'':'No match. Try another spelling.';if(w)pick(w)};
+ ['layer','ssp','per','rec'].forEach(i=>$(i).onchange=draw);pick(C.w.find(w=>w.n=='Cheha'));draw();
+ // diversity
+ const K=[...D.sites].sort((a,b)=>b.landraces-a.landraces);
+ $('divtext').textContent=`A survey of ${D.households} farms in 20 kebeles recorded ${D.landraces} named landraces (Blomme et al., 2023). ${D.single_farm} of them were found on a single farm, so a programme that spreads only a few varieties could lose many.`;
+ bars($('keb'),K.map(s=>({k:s.kebele,v:s.landraces,t:`${s.kebele}, ${s.woreda} (${s.zone})\n${s.landraces} landraces on ${s.households} farms\n${s.mean_landraces_per_farm} per farm on average\nMedian altitude ${Math.round(s.median_altitude_m).toLocaleString('en')} m`})),{max:45});
+ const T=[...D.top].sort((a,b)=>b.nr_reported-a.nr_reported).slice(0,15),dt=()=>{const f=$('trait').value;bars($('tr'),[...T].sort((a,b)=>b[f]-a[f]).map(d=>({k:d.enset_landrace,v:d[f],t:`${d.enset_landrace}\n${d[f]}% of ${d.nr_reported} reporting farmers`})),{max:100,fmt:x=>Math.round(x)+'%'})};$('trait').onchange=dt;dt();
+ // nutrition
+ const yl=y=>y==2024?'2024–25':''+y;
+ function nut(){const f=$('ind').value,d=N.filter(x=>x.indicator_id==f),t=d.filter(x=>x.group=='Total').sort((a,b)=>a.year-b.year),s=$('line');s.replaceChildren();s.setAttribute('viewBox','0 0 480 300');
+  const mx=Math.ceil(Math.max(...t.map(x=>x.value_pct))/20)*20,X=y=>66+(y-2000)/25*380,Y=v=>262-v/mx*236;for(let i=0;i<=4;i++){const v=mx/4*i;el('line',{x1:40,x2:462,y1:Y(v),y2:Y(v),stroke:i?'var(--grid)':'var(--axis)'},s);el('text',{x:34,y:Y(v)+4,'text-anchor':'end'},s,v)}
+  el('path',{d:'M'+t.map(x=>X(x.year)+' '+Y(x.value_pct)).join('L'),fill:'none',stroke:'var(--s1)','stroke-width':2,'stroke-linejoin':'round'},s);
+  t.forEach((x,i)=>{el('text',{x:X(x.year),y:282,'text-anchor':'middle'},s,yl(x.year));const g=el('g',{},s);el('circle',{cx:X(x.year),cy:Y(x.value_pct),r:16,fill:'transparent'},g);el('circle',{cx:X(x.year),cy:Y(x.value_pct),r:5,fill:'var(--s1)',stroke:'var(--surface)','stroke-width':2},g);if(!i||i==t.length-1)el('text',{x:X(x.year),y:Y(x.value_pct)-12,'text-anchor':'middle',class:'v'},s,x.value_pct+'%');tip(g,()=>`${yl(x.year)}: ${x.value_pct}%`)});
+  const y=t.at(-1).year,r=d.filter(x=>x.group=='Region'&&x.year==y&&!(y==2024&&x.category=='SNNPR')).sort((a,b)=>b.value_pct-a.value_pct);$('regh').textContent=`Regions, ${yl(y)} (%)`;
+  bars($('reg'),r.map(x=>({k:x.category,v:x.value_pct,t:`${x.category}: ${x.value_pct}%\nSample: ${x.n_unweighted.toLocaleString('en')}`})),{max:Math.max(...r.map(x=>x.value_pct))*1.02,left:142,ref:{v:t.at(-1).value_pct,k:`Ethiopia ${t.at(-1).value_pct}%`}});
+  const ys=t.map(x=>x.year),cs=[...new Set(d.filter(x=>x.group=='Region').map(x=>x.category))].sort();table($('nuttab'),['Region',...ys.map(yl)],['Ethiopia',...cs].map(c=>[c,...ys.map(q=>{const z=d.find(x=>x.year==q&&(c=='Ethiopia'?x.group=='Total':x.group=='Region'&&x.category==c));return z?z.value_pct.toFixed(1):'–'})]))}
+ $('ind').onchange=nut;nut();
+ [['WorldClim 2.1 and CMIP6 (5 models, 2 scenarios)','Climate maps','Shown','Non-commercial use','https://www.worldclim.org/data/cmip6/cmip6climate.html'],['Enset landrace survey, Blomme et al. 2023','Landrace diversity and traits','Shown','CC BY 4.0','https://doi.org/10.5281/zenodo.7949946'],['GBIF records of Ensete ventricosum','Counts per woreda','Shown','CC0, CC BY and CC BY-NC records','https://www.gbif.org/species/search?q=Ensete%20ventricosum'],['DHS surveys 2000 to 2024–25, published indicators','Nutrition','Shown','Cite The DHS Program','https://api.dhsprogram.com/'],['UN OCHA administrative boundaries','Woredas and regions','Shown','CC BY-IGO','https://data.humdata.org/dataset/cod-ab-eth'],['NASA NEX-GDDP-CMIP6 daily projections','Heat, dry spells, more models','Planned','Open','https://www.nccs.nasa.gov/services/data-collections/land-based-products/nex-gddp-cmip6'],['FAO and IIASA GAEZ v5','Suitability of companion crops','Planned','See provider','https://gaez.fao.org/'],['Ethiopian food composition data','Nutrient supply from crop mixes','Planned','To be confirmed',''],['Ethiopia Socioeconomic Panel Survey','Household diets','Planned','Registration needed','https://microdata.worldbank.org/'],['Genebank and research-centre enset records','Suitability modelling','Needs agreement','Not public','']].forEach(([a,b,c,d,u])=>{const r=h('tr',null,$('cat')),q=h('td',null,r);if(u){const l=h('a',a,q);l.href=u}else q.textContent=a;[b,c,d].forEach(x=>h('td',x,r))});
+ document.body.dataset.ready=1;
+}).catch(e=>{console.error(e);h('p','The data could not be loaded. Please reload the page.',$('kpis'))});
+</script></body></html>

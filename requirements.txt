@@ -1,0 +1,4 @@
+numpy
+pandas
+rasterio
+shapely>=2.1
